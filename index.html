@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#06111c" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <meta name="description" content="在极光下点亮你的圣诞树，收藏属于你的冬夜回忆。" />
+    <title>Merry Christmas</title>
+    <script>
+      (function () {
+        var photos = [{"id":"builtin-01","url":"photos/01.webp","opening":true},{"id":"builtin-02","url":"photos/02.webp","opening":true},{"id":"builtin-03","url":"photos/03.webp","opening":true},{"id":"builtin-04","url":"photos/04.webp","opening":true},{"id":"builtin-05","url":"photos/05.webp","opening":true},{"id":"builtin-06","url":"photos/06.webp","opening":true},{"id":"builtin-07","url":"photos/07.webp","opening":true},{"id":"builtin-08","url":"photos/08.webp","opening":true},{"id":"builtin-09","url":"photos/09.webp","opening":true},{"id":"builtin-10","url":"photos/10.webp","opening":true},{"id":"builtin-11","url":"photos/11.webp","opening":true},{"id":"builtin-12","url":"photos/12.webp","opening":true},{"id":"builtin-13","url":"photos/13.webp","opening":true},{"id":"builtin-14","url":"photos/14.webp","opening":true},{"id":"builtin-15","url":"photos/15.webp","opening":false},{"id":"builtin-16","url":"photos/16.webp","opening":false},{"id":"builtin-17","url":"photos/17.webp","opening":false},{"id":"builtin-18","url":"photos/18.webp","opening":false},{"id":"builtin-19","url":"photos/19.webp","opening":false},{"id":"builtin-20","url":"photos/20.webp","opening":false},{"id":"builtin-21","url":"photos/21.webp","opening":false},{"id":"builtin-22","url":"photos/22.webp","opening":false},{"id":"builtin-23","url":"photos/23.webp","opening":false},{"id":"builtin-24","url":"photos/24.webp","opening":false},{"id":"builtin-25","url":"photos/25.webp","opening":false},{"id":"builtin-26","url":"photos/26.webp","opening":false},{"id":"builtin-27","url":"photos/27.webp","opening":false},{"id":"builtin-28","url":"photos/28.webp","opening":false},{"id":"builtin-29","url":"photos/29.webp","opening":false},{"id":"builtin-30","url":"photos/30.webp","opening":false},{"id":"builtin-31","url":"photos/31.webp","opening":false},{"id":"builtin-32","url":"photos/32.webp","opening":false},{"id":"builtin-33","url":"photos/33.webp","opening":false}]
+        function shuffle(list) {
+          for (var index = list.length - 1; index > 0; index--) {
+            var swapIndex = Math.floor(Math.random() * (index + 1))
+            var current = list[index]
+            list[index] = list[swapIndex]
+            list[swapIndex] = current
+          }
+          return list
+        }
+        var openingPhotos = shuffle(photos.filter(function (photo) { return photo.opening }))
+        var remainingPhotos = shuffle(photos.filter(function (photo) { return !photo.opening }))
+        var orderedPhotos = openingPhotos.concat(remainingPhotos)
+        window.__AURORA_PLAYBACK_ORDER__ = orderedPhotos.map(function (photo) { return photo.id })
+        orderedPhotos.slice(0, 3).forEach(function (photo, index) {
+          var link = document.createElement('link')
+          link.rel = 'preload'
+          link.as = 'image'
+          link.type = 'image/webp'
+          link.href = './' + photo.url
+          if (index < 2) link.fetchPriority = 'high'
+          document.head.appendChild(link)
+        })
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-vDPE9xHy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B1hPCIuD.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        window.addEventListener('vite:preloadError', function (event) {
+          try {
+            var key = 'aurora-noel:chunk-reload'
+            var last = Number(sessionStorage.getItem(key) || 0)
+            if (Date.now() - last < 30000) return
+            sessionStorage.setItem(key, String(Date.now()))
+            event.preventDefault()
+            var url = new URL(location.href)
+            url.searchParams.set('_fresh', Date.now().toString(36))
+            location.replace(url.href)
+          } catch (_) {}
+        })
+      })()
+    </script>
+  </body>
+</html>

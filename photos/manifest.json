@@ -1,0 +1,266 @@
+[
+  {
+    "id": "builtin-01",
+    "name": "回忆 01",
+    "url": "photos/01.webp",
+    "width": 1200,
+    "height": 764,
+    "opening": true
+  },
+  {
+    "id": "builtin-02",
+    "name": "回忆 02",
+    "url": "photos/02.webp",
+    "width": 675,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-03",
+    "name": "回忆 03",
+    "url": "photos/03.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-04",
+    "name": "回忆 04",
+    "url": "photos/04.webp",
+    "width": 364,
+    "height": 364,
+    "opening": true
+  },
+  {
+    "id": "builtin-05",
+    "name": "回忆 05",
+    "url": "photos/05.webp",
+    "width": 1200,
+    "height": 800,
+    "opening": true
+  },
+  {
+    "id": "builtin-06",
+    "name": "回忆 06",
+    "url": "photos/06.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-07",
+    "name": "回忆 07",
+    "url": "photos/07.webp",
+    "width": 800,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-08",
+    "name": "回忆 08",
+    "url": "photos/08.webp",
+    "width": 670,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-09",
+    "name": "回忆 09",
+    "url": "photos/09.webp",
+    "width": 600,
+    "height": 800,
+    "opening": true
+  },
+  {
+    "id": "builtin-10",
+    "name": "回忆 10",
+    "url": "photos/10.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-11",
+    "name": "回忆 11",
+    "url": "photos/11.webp",
+    "width": 677,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-12",
+    "name": "回忆 12",
+    "url": "photos/12.webp",
+    "width": 880,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-13",
+    "name": "回忆 13",
+    "url": "photos/13.webp",
+    "width": 904,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-14",
+    "name": "回忆 14",
+    "url": "photos/14.webp",
+    "width": 532,
+    "height": 1200,
+    "opening": true
+  },
+  {
+    "id": "builtin-15",
+    "name": "回忆 15",
+    "url": "photos/15.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-16",
+    "name": "回忆 16",
+    "url": "photos/16.webp",
+    "width": 997,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-17",
+    "name": "回忆 17",
+    "url": "photos/17.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-18",
+    "name": "回忆 18",
+    "url": "photos/18.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-19",
+    "name": "回忆 19",
+    "url": "photos/19.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-20",
+    "name": "回忆 20",
+    "url": "photos/20.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-21",
+    "name": "回忆 21",
+    "url": "photos/21.webp",
+    "width": 1138,
+    "height": 908,
+    "opening": false
+  },
+  {
+    "id": "builtin-22",
+    "name": "回忆 22",
+    "url": "photos/22.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-23",
+    "name": "回忆 23",
+    "url": "photos/23.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-24",
+    "name": "回忆 24",
+    "url": "photos/24.webp",
+    "width": 1195,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-25",
+    "name": "回忆 25",
+    "url": "photos/25.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-26",
+    "name": "回忆 26",
+    "url": "photos/26.webp",
+    "width": 904,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-27",
+    "name": "回忆 27",
+    "url": "photos/27.webp",
+    "width": 1198,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-28",
+    "name": "回忆 28",
+    "url": "photos/28.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-29",
+    "name": "回忆 29",
+    "url": "photos/29.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-30",
+    "name": "回忆 30",
+    "url": "photos/30.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-31",
+    "name": "回忆 31",
+    "url": "photos/31.webp",
+    "width": 904,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-32",
+    "name": "回忆 32",
+    "url": "photos/32.webp",
+    "width": 904,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-33",
+    "name": "回忆 33",
+    "url": "photos/33.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  }
+]
