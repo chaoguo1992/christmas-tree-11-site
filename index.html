@@ -9,7 +9,8 @@
     <title>Merry Christmas</title>
     <script>
       (function () {
-        var photos = [{"id":"builtin-01","url":"photos/01.webp","opening":true},{"id":"builtin-02","url":"photos/02.webp","opening":true},{"id":"builtin-03","url":"photos/03.webp","opening":true},{"id":"builtin-04","url":"photos/04.webp","opening":true},{"id":"builtin-05","url":"photos/05.webp","opening":true},{"id":"builtin-06","url":"photos/06.webp","opening":true},{"id":"builtin-07","url":"photos/07.webp","opening":true},{"id":"builtin-08","url":"photos/08.webp","opening":true},{"id":"builtin-09","url":"photos/09.webp","opening":true},{"id":"builtin-10","url":"photos/10.webp","opening":true},{"id":"builtin-11","url":"photos/11.webp","opening":true},{"id":"builtin-12","url":"photos/12.webp","opening":true},{"id":"builtin-13","url":"photos/13.webp","opening":true},{"id":"builtin-14","url":"photos/14.webp","opening":true},{"id":"builtin-15","url":"photos/15.webp","opening":false},{"id":"builtin-16","url":"photos/16.webp","opening":false},{"id":"builtin-17","url":"photos/17.webp","opening":false},{"id":"builtin-18","url":"photos/18.webp","opening":false},{"id":"builtin-19","url":"photos/19.webp","opening":false},{"id":"builtin-20","url":"photos/20.webp","opening":false},{"id":"builtin-21","url":"photos/21.webp","opening":false},{"id":"builtin-22","url":"photos/22.webp","opening":false},{"id":"builtin-23","url":"photos/23.webp","opening":false},{"id":"builtin-24","url":"photos/24.webp","opening":false},{"id":"builtin-25","url":"photos/25.webp","opening":false},{"id":"builtin-26","url":"photos/26.webp","opening":false},{"id":"builtin-27","url":"photos/27.webp","opening":false},{"id":"builtin-28","url":"photos/28.webp","opening":false},{"id":"builtin-29","url":"photos/29.webp","opening":false},{"id":"builtin-30","url":"photos/30.webp","opening":false},{"id":"builtin-31","url":"photos/31.webp","opening":false},{"id":"builtin-32","url":"photos/32.webp","opening":false},{"id":"builtin-33","url":"photos/33.webp","opening":false}]
+        var photos = [{"id":"builtin-01","url":"photos/01.webp","opening":true},{"id":"builtin-02","url":"photos/02.webp","opening":true},{"id":"builtin-03","url":"photos/03.webp","opening":true},{"id":"builtin-04","url":"photos/04.webp","opening":true},{"id":"builtin-05","url":"photos/05.webp","opening":true},{"id":"builtin-06","url":"photos/06.webp","opening":true},{"id":"builtin-07","url":"photos/07.webp","opening":true},{"id":"builtin-08","url":"photos/08.webp","opening":true},{"id":"builtin-09","url":"photos/09.webp","opening":true},{"id":"builtin-10","url":"photos/10.webp","opening":true},{"id":"builtin-11","url":"photos/11.webp","opening":true},{"id":"builtin-12","url":"photos/12.webp","opening":true},{"id":"builtin-13","url":"photos/13.webp","opening":false},{"id":"builtin-14","url":"photos/14.webp","opening":true},{"id":"builtin-15","url":"photos/15.webp","opening":false},{"id":"builtin-16","url":"photos/16.webp","opening":false},{"id":"builtin-17","url":"photos/17.webp","opening":false},{"id":"builtin-18","url":"photos/18.webp","opening":false},{"id":"builtin-19","url":"photos/19.webp","opening":false},{"id":"builtin-20","url":"photos/20.webp","opening":false},{"id":"builtin-21","url":"photos/21.webp","opening":false},{"id":"builtin-22","url":"photos/22.webp","opening":false},{"id":"builtin-23","url":"photos/23.webp","opening":false},{"id":"builtin-24","url":"photos/24.webp","opening":false},{"id":"builtin-25","url":"photos/25.webp","opening":false},{"id":"builtin-26","url":"photos/26.webp","opening":false},{"id":"builtin-27","url":"photos/27.webp","opening":false},{"id":"builtin-28","url":"photos/28.webp","opening":false},{"id":"builtin-29","url":"photos/29.webp","opening":false},{"id":"builtin-30","url":"photos/30.webp","opening":false},{"id":"builtin-31","url":"photos/31.webp","opening":false},{"id":"builtin-32","url":"photos/32.webp","opening":false},{"id":"builtin-33","url":"photos/33.webp","opening":false}]
+        var pinnedFirstId = "builtin-09"
         function shuffle(list) {
           for (var index = list.length - 1; index > 0; index--) {
             var swapIndex = Math.floor(Math.random() * (index + 1))
@@ -19,9 +20,11 @@
           }
           return list
         }
-        var openingPhotos = shuffle(photos.filter(function (photo) { return photo.opening }))
+        var openingPhotos = photos.filter(function (photo) { return photo.opening })
+        var pinnedPhotos = openingPhotos.filter(function (photo) { return photo.id === pinnedFirstId })
+        var otherOpeningPhotos = shuffle(openingPhotos.filter(function (photo) { return photo.id !== pinnedFirstId }))
         var remainingPhotos = shuffle(photos.filter(function (photo) { return !photo.opening }))
-        var orderedPhotos = openingPhotos.concat(remainingPhotos)
+        var orderedPhotos = pinnedPhotos.concat(otherOpeningPhotos, remainingPhotos)
         window.__AURORA_PLAYBACK_ORDER__ = orderedPhotos.map(function (photo) { return photo.id })
         orderedPhotos.slice(0, 3).forEach(function (photo, index) {
           var link = document.createElement('link')
@@ -34,7 +37,7 @@
         })
       })()
     </script>
-    <script type="module" crossorigin src="./assets/index-C3xwLp7C.js"></script>
+    <script type="module" crossorigin src="./assets/index-DJ3Yuo6-.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-B1hPCIuD.css">
   </head>
   <body>
