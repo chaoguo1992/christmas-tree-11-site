@@ -262,5 +262,79 @@
     "width": 1200,
     "height": 900,
     "opening": false
+  },
+  {
+    "id": "builtin-34",
+    "name": "回忆 34",
+    "url": "photos/34.webp",
+    "width": 685,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-35",
+    "name": "回忆 35",
+    "url": "photos/35.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": true,
+    "openingFinale": true,
+    "extraDwellMs": 10000
+  },
+  {
+    "id": "builtin-36",
+    "name": "回忆 36",
+    "url": "photos/36.webp",
+    "width": 1200,
+    "height": 554,
+    "opening": false
+  },
+  {
+    "id": "builtin-37",
+    "name": "回忆 37",
+    "url": "photos/37.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-38",
+    "name": "回忆 38",
+    "url": "photos/38.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-39",
+    "name": "回忆 39",
+    "url": "photos/39.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-40",
+    "name": "回忆 40",
+    "url": "photos/40.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-41",
+    "name": "回忆 41",
+    "url": "photos/41.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-42",
+    "name": "回忆 42",
+    "url": "photos/42.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
   }
 ]
