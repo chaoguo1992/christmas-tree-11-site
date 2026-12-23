@@ -336,5 +336,45 @@
     "width": 1200,
     "height": 900,
     "opening": false
+  },
+  {
+    "id": "builtin-43",
+    "name": "回忆 43",
+    "url": "photos/43.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-44",
+    "name": "回忆 44",
+    "url": "photos/44.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
+  },
+  {
+    "id": "builtin-45",
+    "name": "回忆 45",
+    "url": "photos/45.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-46",
+    "name": "回忆 46",
+    "url": "photos/46.webp",
+    "width": 1200,
+    "height": 900,
+    "opening": false
+  },
+  {
+    "id": "builtin-47",
+    "name": "回忆 47",
+    "url": "photos/47.webp",
+    "width": 900,
+    "height": 1200,
+    "opening": false
   }
 ]
